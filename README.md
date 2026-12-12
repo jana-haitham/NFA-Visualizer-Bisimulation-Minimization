@@ -148,7 +148,8 @@ NFA-Visualizer/
 
 DOI: https://doi.org/10.1016/j.tcs.2024.114621
 
-Add the paper PDF separately to the repository if redistribution is permitted by the publisher/licence or by your course requirements. Otherwise, link to the publisher/DOI page rather than uploading a copyrighted copy.
+[Bianchini-2024-TCS-VoR.pdf](https://github.com/user-attachments/files/36247983/Bianchini-2024-TCS-VoR.pdf)
+
 
 ## Academic project
 
